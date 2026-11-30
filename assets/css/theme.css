@@ -1,0 +1,395 @@
+
+/* =========================================================
+   SCALE GALAXY DASHBOARD
+   Minimal Scientific Design System
+========================================================= */
+
+/* ---------- 1. Design tokens ---------- */
+
+:root {
+    --scale-navy: #25374A;
+    --scale-blue: #73869B;
+    --scale-sand: #B68C68;
+
+    --bg-main: #FFFFFF;
+    --bg-sidebar: #F7F8F9;
+    --bg-soft: #F5F6F7;
+
+    --text-primary: #344054;
+    --text-secondary: #75808A;
+    --text-muted: #98A1AA;
+
+    --border: #E3E7EB;
+    --border-hover: #B9C6D2;
+
+    --radius: 8px;
+    --sidebar-width: 248px;
+
+    --font-main: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- 2. Global ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg-main);
+    color: var(--text-primary);
+    font-family: var(--font-main);
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ---------- 3. Main application layout ---------- */
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 38px 48px;
+    background: var(--bg-main);
+}
+
+/* ---------- 4. Sidebar ---------- */
+
+.sidebar {
+    width: var(--sidebar-width);
+    min-width: var(--sidebar-width);
+    min-height: 100vh;
+    background: var(--bg-sidebar);
+    border-right: 1px solid var(--border);
+    padding: 28px 16px 20px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 10px 25px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 24px;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    background: var(--scale-navy);
+    color: white;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+.brand-name {
+    font-size: 16px;
+    font-weight: 650;
+    letter-spacing: 1.1px;
+    color: var(--scale-navy);
+}
+
+.brand-subtitle {
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 1.2px;
+    margin-top: 3px;
+}
+
+/* Navigation */
+
+.sidebar-section-label {
+    padding: 0 12px;
+    margin: 0 0 10px;
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 12px;
+    margin-bottom: 4px;
+
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 450;
+
+    border-radius: 6px;
+    transition: all 0.18s ease;
+}
+
+.nav-link:hover {
+    background: #EDF0F3;
+    color: var(--scale-navy);
+}
+
+.nav-link.active {
+    background: #E7EDF3;
+    color: var(--scale-navy);
+    font-weight: 600;
+}
+
+.nav-icon {
+    width: 17px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 18px 10px 5px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- 5. Page header ---------- */
+
+.page-header {
+    margin-bottom: 28px;
+}
+
+.breadcrumb {
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.page-title {
+    color: var(--scale-navy);
+    font-size: 29px;
+    font-weight: 500;
+    letter-spacing: -0.7px;
+    line-height: 1.3;
+    margin: 0 0 7px;
+}
+
+.page-subtitle {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.page-divider {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 25px 0 28px;
+}
+
+/* ---------- 6. Statistics ---------- */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 36px;
+}
+
+.stat-card {
+    padding: 17px 19px;
+    background: var(--bg-soft);
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+}
+
+.stat-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.9px;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.stat-value {
+    color: var(--scale-navy);
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: -0.5px;
+}
+
+.stat-description {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 5px;
+}
+
+/* ---------- 7. Section titles ---------- */
+
+.section-title {
+    font-size: 18px;
+    font-weight: 550;
+    color: var(--scale-navy);
+    margin: 0 0 5px;
+}
+
+.section-description {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 18px;
+}
+
+/* ---------- 8. Module cards ---------- */
+
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.module-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 168px;
+
+    padding: 22px;
+    background: var(--bg-main);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    transition: border-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.module-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-2px);
+}
+
+.module-icon {
+    color: var(--scale-blue);
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.module-title {
+    color: var(--scale-navy);
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 7px;
+}
+
+.module-description {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0 0 18px;
+}
+
+.module-link {
+    color: var(--scale-blue);
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* ---------- 9. General cards ---------- */
+
+.scale-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+}
+
+/* ---------- 10. Buttons ---------- */
+
+.scale-button {
+    background: var(--scale-navy);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.scale-button:hover {
+    background: var(--scale-blue);
+}
+
+/* ---------- 11. Footer ---------- */
+
+.page-footer {
+    margin-top: 45px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 10px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- 12. Responsive ---------- */
+
+@media (max-width: 900px) {
+    :root {
+        --sidebar-width: 200px;
+    }
+
+    .main-content {
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 650px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .main-content {
+        padding: 24px 18px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .modules-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+}

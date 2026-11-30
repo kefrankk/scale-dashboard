@@ -15,7 +15,6 @@ However, the application was designed to be flexible and can be adapted to any t
 
 Expected data may include information such as:
 
-- Object identifiers
 - Celestial coordinates (RA/Dec)
 - Stellar continuum model
 - Emission-line measurements

@@ -6,6 +6,23 @@ Interactive dashboard for visualization and exploration of astronomical data.
 
 Scale Dashboard is a web application designed to facilitate the visualization of astronomical datasets through interactive plots and dashboards. The platform provides dedicated views for spectral analysis, abundance studies, BPT diagnostics, sky mapping, and statistical exploration.
 
+## Data Availability
+The datasets used during the development of this dashboard are not currently included in this repository.
+
+Only the dashboard framework and visualization tools are provided. The original scientific data cannot be distributed at this time.
+
+However, the application was designed to be flexible and can be adapted to any tabular dataset containing the required information for each analysis module. By modifying the data loading functions and mapping the appropriate columns, users can integrate their own datasets and generate the corresponding visualizations.
+
+Expected data may include information such as:
+
+- Object identifiers
+- Celestial coordinates (RA/Dec)
+- Stellar continuum model
+- Emission-line measurements
+- Chemical abundance estimates
+
+Refer to the data loading utilities in `src/loaders.py` for customization and integration of new datasets.
+
 
 ## Features
 
@@ -92,7 +109,7 @@ http://127.0.0.1:8050/
 
 ## Dashboard preview
 
-![alt text](image.png)
+![alt text](home_page.png)
 
 ## How to Use
 
@@ -117,21 +134,17 @@ Displays chemical abundance distributions and related visualizations for the sel
 Provides descriptive statistics and summary visualizations of the loaded dataset.
 
 
-## Data Availability
-The datasets used during the development of this dashboard are not currently included in this repository.
 
-Only the dashboard framework and visualization tools are provided. The original scientific data cannot be distributed at this time.
+## Contributing
 
-However, the application was designed to be flexible and can be adapted to any tabular dataset containing the required information for each analysis module. By modifying the data loading functions and mapping the appropriate columns, users can integrate their own datasets and generate the corresponding visualizations.
+Suggestions, improvements, and bug reports are welcome. Feel free to open an issue or submit a pull request.
 
-Expected data may include information such as:
+## Author
+Developed by Kelly F. Heckler
 
-- Object identifiers
-- Celestial coordinates (RA/Dec)
-- Emission-line measurements
-- Chemical abundance estimates
-- Spectral data
-- Statistical properties of observed objects
+This project was created as part of a scientific research initiative focused on the visualization and exploration of astronomical data.
 
-Refer to the data loading utilities in `src/loaders.py` for customization and integration of new datasets.
+## Acknowledgements
+This project was developed with support from the São Paulo Research Foundation (FAPESP).
 
+The author gratefully acknowledges FAPESP for funding and supporting the research activities that contributed to the development of this dashboard and its associated scientific analyses.

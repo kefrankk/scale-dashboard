@@ -1,12 +1,12 @@
-# SCALE - Dashboard
+# 🌌 SCALE - Dashboard
 
 Interactive dashboard for visualization and exploration of astronomical data.
 
-## Overview
+## ✨ Overview
 
 Scale Dashboard is a web application designed to facilitate the visualization of astronomical datasets through interactive plots and dashboards. The platform provides dedicated views for spectral analysis, abundance studies, BPT diagnostics, sky mapping, and statistical exploration.
 
-## Data Availability
+## ✨ Data Availability
 The datasets used during the development of this dashboard are not currently included in this repository.
 
 Only the dashboard framework and visualization tools are provided. The original scientific data cannot be distributed at this time.
@@ -24,7 +24,7 @@ Expected data may include information such as:
 Refer to the data loading utilities in `src/loaders.py` for customization and integration of new datasets.
 
 
-## Features
+## ✨ Features
 
 - 🏠 Home page with project overview
 - 🌌 Sky map visualization
@@ -35,7 +35,7 @@ Refer to the data loading utilities in `src/loaders.py` for customization and in
 - 🎨 Custom dashboard theme and styling
 - ⚡ Interactive Plotly visualizations
 
-## Project Structure
+## ✨ Project Structure
 
 ```
 scale-dashboard/
@@ -59,7 +59,7 @@ scale-dashboard/
 └── README.md
 ```
 
-## Installation
+## ✨ Installation
 
 Clone the repository:
 
@@ -93,7 +93,7 @@ pip install -r requirements.txt
 ```
 
 
-## Running the Application
+## ✨ Running the Application
 
 Start the dashboard with:
 
@@ -107,11 +107,11 @@ Then open your browser and navigate to:
 http://127.0.0.1:8050/
 ```
 
-## Dashboard preview
+## ✨ Dashboard preview
 
 ![alt text](home_page.png)
 
-## How to Use
+## ✨ How to Use
 
 After starting the application, navigate through the pages using the sidebar menu.
 
@@ -135,11 +135,11 @@ Provides descriptive statistics and summary visualizations of the loaded dataset
 
 
 
-## Contributing
+## ✨ Contributing
 
 Suggestions, improvements, and bug reports are welcome. Feel free to open an issue or submit a pull request.
 
-## Author
+## ✨ Author
 Developed by Kelly F. Heckler
 
 This project was created as part of a scientific research initiative focused on the visualization and exploration of astronomical data.
